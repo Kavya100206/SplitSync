@@ -1,0 +1,19 @@
+# Build / deps
+node_modules/
+dist/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Prisma — keep the schema and migrations in git; ignore generated client (lives in node_modules)
+prisma/dev.db
+prisma/dev.db-journal
+
+# Test artifacts
+coverage/
+
+# Logs
+*.log
+*.tsbuildinfo

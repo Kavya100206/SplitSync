@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+
+# Environment — never commit secrets, but DO commit .env.example
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.AppleDouble
+.LSOverride
+
+# Testing / coverage
+coverage/
+.nyc_output/
+
+# Cache
+.vite/
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+
+# Local
+*.local
+
+# Misc
+.turbo/
+.next/
+.eslintcache
+KEY_PROMPTS.md

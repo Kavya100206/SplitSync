@@ -1,0 +1,19 @@
+# Build / deps
+node_modules/
+dist/
+dist-ssr/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Vite cache
+.vite/
+
+# Logs
+*.log
+*.tsbuildinfo
+
+# Misc
+*.local
