@@ -1,8 +1,9 @@
-# Splitwise Clone
+# SplitSync
 
 A simplified Splitwise-inspired shared-expense tracker. Create groups, add expenses with flexible split rules, chat on an expense in real time, track who owes whom, and settle up.
 
-Built as an internship assignment using **Claude Code** as the primary development collaborator.
+## Live URL
+https://split-sync-79g7.vercel.app/
 
 ## Features
 
@@ -22,9 +23,6 @@ Built as an internship assignment using **Claude Code** as the primary developme
 | Database    | PostgreSQL, Prisma                                                |
 | Deployment  | Vercel (frontend), Render (backend), Neon (Postgres)             |
 
-## AI Tool Used
-
-**Claude Code** was used as the primary development collaborator. The full working context, interview answers, decisions, schema, and prompts are captured in `AI_CONTEXT.md`, with the planning summary in `BUILD_PLAN.md` and key prompts in `KEY_PROMPTS.md`.
 
 ## Repository Layout
 
@@ -34,7 +32,6 @@ Built as an internship assignment using **Claude Code** as the primary developme
 ├── frontend/       # React + Vite client
 ├── AI_CONTEXT.md   # source of truth (product, schema, API, decisions)
 ├── BUILD_PLAN.md   # product research, architecture, AI process, tradeoffs
-├── KEY_PROMPTS.md  # the prompts that drove the build
 └── README.md
 ```
 
@@ -114,7 +111,4 @@ npm test     # unit tests for split resolution + balance calc (Vitest)
 
 The split and balance tests assert the zero-sum invariant: within any group the sum of all member balances is always 0.
 
-## Live URLs
 
-- App: _<deployed Vercel URL>_
-- API: _<deployed Render URL>_
